@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: f0a618cd8ecb42f1842830a7ca5bde2d
+timeCreated: 1567503182
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: "albr85w"
+  fontNames:
+  - Albertus Extra Bold
+  fallbackFontReferences: []
+  customCharacters:
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName: 
+  assetBundleVariant: 

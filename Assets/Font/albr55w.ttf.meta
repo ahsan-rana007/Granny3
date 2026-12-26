@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: b89e20ea8f2b46139fe8d2db1d9e41fd
+timeCreated: 1567503182
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: "albr55w"
+  fontNames:
+  - Albertus Medium
+  fallbackFontReferences: []
+  customCharacters:
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName: 
+  assetBundleVariant: 
