@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: "Street Wall015"
+  serializedVersion: 8
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 24
+    topology: 0
+    firstVertex: 0
+    vertexCount: 14
+    localAABB:
+      m_Center: {x: -2.57502, y: 7.450581E-09, z: 1.972041}
+      m_Extent: {x: 12.51548, y: 0.1727307, z: 1.972041}
+  m_Shapes:
+    vertices:
+    shapes:
+    channels:
+    fullWeights:
+  m_BindPose:
+  m_BoneNames:
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 0
+  m_KeepIndices: 0
+  m_IndexFormat: 0
+  m_IndexBuffer: 0000010002000100000003000000040003000400000005000600070008000700060009000A000B000C000B000A000D00
+  m_Skin:
+  m_VertexData:
+    m_CurrentChannels: 139
+    m_VertexCount: 14
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 32
+      format: 0
+      dimension: 4
+    m_DataSize: 672
+    _typelessdata: 580A1F4152E030BED56B7C4034BE343F974B35BF00000000121DD63F40F87F3F974B353F33BE343F000000000000803F200C1F41163D073E000000008E4B353F3DBE343F00000000CAE1DA3F2890043F3DBE34BF8E4B353F000000000000803F200C1F41173D073ED56B7C40934B353F38BE343F00000000CAE1DA3F40F87F3F37BE34BF934B353F000000000000803F580A1F4153E030BE0000000039BE343F924B35BF00000000121DD63F2890043F924B353F39BE343F000000000000803FB07271C1163D07BE000000008E4B35BF3DBE34BF000000000F7AB1BF2C90043F3CBE343F8E4B35BF000000000000803FB07271C1143D07BED56B7C40934B35BF38BE34BF000000000F7AB1BF40F87F3F38BE343F934B35BF000000000000803FB07271C1163D07BE000000008E4B35BF3DBE34BF00000000FDFEDA3F2890043F3DBE343F8E4B35BF000000000000803FE97071C154E0303ED56B7C4033BE34BF974B353F00000000433AD63F40F87F3F994B35BF31BE34BF000000000000803FE97071C153E0303E0000000039BE34BF924B353F00000000433AD63F2890043F924B35BF39BE34BF000000000000803FB07271C1143D07BED56B7C40934B35BF38BE34BF00000000FDFEDA3F40F87F3F37BE343F934B35BF000000000000803FE97071C154E0303ED56B7C4033BE34BF974B353F00000000330E134040F87F3F964B35BF34BE34BF000000000000803F200C1F41163D073E000000008E4B353F3DBE343F0000000076F542BF2C90043F3CBE34BF8E4B353F000000000000803FE97071C153E0303E0000000039BE34BF924B353F00000000330E13402C90043F944B35BF37BE34BF000000000000803F200C1F41173D073ED56B7C40934B353F38BE343F0000000076F542BF40F87F3F38BE34BF934B353F000000000000803F
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: -2.57502, y: 7.450581E-09, z: 1.972041}
+    m_Extent: {x: 12.51548, y: 0.1727307, z: 1.972041}
+  m_MeshUsageFlags: 4
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  m_MeshOptimized: 0
