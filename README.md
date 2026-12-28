@@ -1,5 +1,7 @@
 # Granny3
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Granny3/)**
+
 A 3D horror-style escape game built in Unity for mobile. Explore the house with on-screen joystick controls, complete the level objective, and avoid the enemy patrolling the rooms.
 
 ## Gameplay / Features
